@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Aries Ventures">
+    <meta
+      name="description"
+      content="Aries Ventures Barbershop — Premium grooming experience with expert barbers. Haircuts, beard trims, and straight razor shaves in a luxury setting."
+    >
+    <meta
+      name="keywords"
+      content="barbers, barbershop, barber shop, haircut, beard trim, shaving, premium grooming, luxury barbershop, aries ventures"
+    >
+
+    <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <title>Aries Ventures Barbershop — Premium Grooming</title>
+  </head>
+
+  <body>
+    <!-- ═══════ NAVIGATION ═══════ -->
+    <nav class="navbar" id="main-navbar">
+      <div class="container">
+        <a href="index.html" class="logo-link">
+          <img
+            class="logo-image"
+            src="assets/images/aries-logo.png"
+            alt="Aries Ventures Barbershop logo"
+          >
+          <div class="logo-text">
+            <span class="logo-name">Aries Ventures</span>
+            <span class="logo-tagline">Barbershop</span>
+          </div>
+        </a>
+
+        <input type="checkbox" id="burger-input">
+        <label class="burger-label" for="burger-input" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <div class="nav-overlay" id="nav-overlay"></div>
+
+        <div class="nav-menu" id="nav-menu">
+          <a href="index.html" class="active">Home</a>
+          <a href="booknow.html">Services & Pricing</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="booknow.html#appointment" class="btn btn-primary nav-book-btn">Book Now</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ═══════ HERO SECTION ═══════ -->
+    <header class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fas fa-crown"></i>
+          <span>Premium Grooming Since 2018</span>
+        </div>
+
+        <h1 class="hero-title">
+          The Art of <br><span class="highlight">Masculine</span> Grooming
+        </h1>
+
+        <p class="hero-description">
+          Step into Aries Ventures Barbershop — where tradition meets modern style.
+          Our master barbers craft precision cuts, sculpted beards, and classic
+          hot-towel shaves in a luxury setting built for gentlemen.
+        </p>
+
+        <div class="hero-actions">
+          <a href="booknow.html#appointment" class="btn btn-primary">
+            <i class="fas fa-calendar-check"></i> Book Appointment
+          </a>
+          <a href="#services" class="btn btn-outline">
+            <i class="fas fa-cut"></i> Our Services
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-scroll-indicator">
+        <div class="scroll-mouse"></div>
+        <span class="scroll-text">Scroll</span>
+      </div>
+    </header>
+
+    <!-- ═══════ MAIN CONTENT ═══════ -->
+    <main>
+      <!-- ── SERVICES SECTION ── -->
+      <section class="services-section section-padding" id="services">
+        <div class="container">
+          <div class="section-header center reveal">
+            <span class="section-label">What We Offer</span>
+            <h2 class="section-title">Our <span>Services</span></h2>
+            <p class="section-subtitle">
+              From classic cuts to premium grooming rituals — every visit is
+              an experience crafted for the modern gentleman.
+            </p>
+            <div class="gold-line"></div>
+          </div>
+
+          <div class="services-grid">
+            <!-- Haircut Card -->
+            <div class="service-card reveal reveal-delay-1">
+              <div class="service-card-image">
+                <img src="assets/images/service-haircut.png" alt="Professional men's haircut at Aries Ventures Barbershop">
+              </div>
+              <div class="service-card-body">
+                <div class="service-icon">
+                  <i class="fas fa-cut"></i>
+                </div>
+                <h3 class="service-card-title">Men's Haircut</h3>
+                <ul class="service-card-list">
+                  <li>Buzz Cut</li>
+                  <li>Crew Cut</li>
+                  <li>Faux Hawk</li>
+                  <li>Spiky Hair</li>
+                  <li>Fade Haircut</li>
+                  <li>Ivy League</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Beard Trim Card -->
+            <div class="service-card reveal reveal-delay-2">
+              <div class="service-card-image">
+                <img src="assets/images/service-beard.png" alt="Professional beard trimming at Aries Ventures Barbershop">
+              </div>
+              <div class="service-card-body">
+                <div class="service-icon">
+                  <i class="fas fa-user-alt"></i>
+                </div>
+                <h3 class="service-card-title">Beard Trim</h3>
+                <ul class="service-card-list">
+                  <li>Stubble</li>
+                  <li>Ducktail</li>
+                  <li>Circle Beard</li>
+                  <li>Goatee</li>
+                  <li>Verdi</li>
+                  <li>Beard Fade</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Shave Card -->
+            <div class="service-card reveal reveal-delay-3">
+              <div class="service-card-image">
+                <img src="assets/images/service-shave.png" alt="Straight razor shave at Aries Ventures Barbershop">
+              </div>
+              <div class="service-card-body">
+                <div class="service-icon">
+                  <i class="fas fa-wind"></i>
+                </div>
+                <h3 class="service-card-title">Classic Shave</h3>
+                <ul class="service-card-list">
+                  <li>Hot Towel Shave</li>
+                  <li>Straight Razor</li>
+                  <li>Eco-Friendly Shave</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── ABOUT SECTION ── -->
+      <section class="about-section section-padding" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-image-wrapper reveal">
+              <div class="about-image">
+                <img src="assets/images/about-tools.png" alt="Premium barbershop tools at Aries Ventures">
+              </div>
+              <div class="about-experience-badge">
+                <span class="number">8+</span>
+                <span class="label">Years Exp.</span>
+              </div>
+            </div>
+
+            <div class="about-content reveal">
+              <span class="section-label">Our Story</span>
+              <h2 class="section-title">Crafted With <span>Passion</span> & Precision</h2>
+              <div class="gold-line-left"></div>
+              <p class="section-subtitle">
+                At Aries Ventures Barbershop, we believe grooming is more than just a service —
+                it's a ritual. Our master barbers blend time-honored techniques with contemporary
+                styles to deliver an experience that looks as good as it feels.
+              </p>
+
+              <div class="about-features">
+                <div class="about-feature">
+                  <i class="fas fa-award"></i>
+                  <div class="about-feature-text">
+                    <strong>Master Barbers</strong>
+                    Skilled professionals with years of expertise
+                  </div>
+                </div>
+                <div class="about-feature">
+                  <i class="fas fa-gem"></i>
+                  <div class="about-feature-text">
+                    <strong>Premium Products</strong>
+                    Only the finest grooming products used
+                  </div>
+                </div>
+                <div class="about-feature">
+                  <i class="fas fa-clock"></i>
+                  <div class="about-feature-text">
+                    <strong>Flexible Hours</strong>
+                    Open 7 days, early mornings & late evenings
+                  </div>
+                </div>
+                <div class="about-feature">
+                  <i class="fas fa-heart"></i>
+                  <div class="about-feature-text">
+                    <strong>Client First</strong>
+                    Your satisfaction is our guarantee
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── DETAIL SERVICES SECTION ── -->
+      <section class="detail-services" id="detail-services">
+        <!-- Haircut Detail -->
+        <div class="detail-service-item reveal">
+          <div class="detail-service-image">
+            <img src="assets/images/pexels-thgusstavo-santana-hair.webp" alt="Barber spraying hair styling product on client after haircut">
+          </div>
+          <div class="detail-service-text">
+            <span class="section-label">01</span>
+            <h3>Men's Haircut</h3>
+            <div class="service-price-badge">
+              <i class="fas fa-tag"></i> Starting from €20
+            </div>
+            <p>
+              Your hair symbolizes your masculinity, personality, and individuality.
+              Rest assured, our professional barbers will do wonders to help you
+              stand out from the crowd. Get comfortable in our premium barber chair
+              and relax while your barber achieves your desired look.
+            </p>
+            <a href="booknow.html#appointment" class="btn btn-outline">Book This Service</a>
+          </div>
+        </div>
+
+        <!-- Beard Detail -->
+        <div class="detail-service-item reveal">
+          <div class="detail-service-image">
+            <img src="assets/images/pexels-thgusstavo-santana-beard.webp" alt="Barber trims a client's thick full beard with a clipper">
+          </div>
+          <div class="detail-service-text">
+            <span class="section-label">02</span>
+            <h3>Beard Trim</h3>
+            <div class="service-price-badge">
+              <i class="fas fa-tag"></i> Starting from €15
+            </div>
+            <p>
+              Our beards are our pride and joy! We provide premium beard trimming
+              with hot, white cotton towels to soften the beard. We explain the
+              growth cycle and recommend our best beard oils for the perfect finish
+              that lasts.
+            </p>
+            <a href="booknow.html#appointment" class="btn btn-outline">Book This Service</a>
+          </div>
+        </div>
+
+        <!-- Shave Detail -->
+        <div class="detail-service-item reveal">
+          <div class="detail-service-image">
+            <img src="assets/images/pexels-thgusstavo-santana-shave.webp" alt="Barber shaves a customer with a straight razor">
+          </div>
+          <div class="detail-service-text">
+            <span class="section-label">03</span>
+            <h3>Classic Shave</h3>
+            <div class="service-price-badge">
+              <i class="fas fa-tag"></i> Starting from €10
+            </div>
+            <p>
+              Nothing compares to the straight razor in its ability to create a
+              smooth, close shave. We provide the complete experience with warm
+              towels and curated skincare products. Your skin is left with a
+              beautiful, healthy glow.
+            </p>
+            <a href="booknow.html#appointment" class="btn btn-outline">Book This Service</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ═══════ FOOTER ═══════ -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Brand Column -->
+          <div class="footer-brand">
+            <a href="index.html" class="logo-link">
+              <img class="logo-image" src="assets/images/aries-logo.png" alt="Aries Ventures Barbershop logo">
+              <div class="logo-text">
+                <span class="logo-name">Aries Ventures</span>
+                <span class="logo-tagline">Barbershop</span>
+              </div>
+            </a>
+            <p>
+              Where tradition meets modern style. Experience premium grooming
+              crafted by master barbers in a luxury setting.
+            </p>
+            <div class="footer-social">
+              <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Visit our Twitter page">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Visit our Facebook page">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Visit our Instagram page">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="booknow.html">Services & Pricing</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="booknow.html#appointment">Book Now</a></li>
+            </ul>
+          </div>
+
+          <!-- Opening Hours -->
+          <div class="footer-col">
+            <h4>Opening Hours</h4>
+            <ul>
+              <li><span>Mon — Sat: 8am – 8pm</span></li>
+              <li><span>Sunday: 10am – 4pm</span></li>
+              <li><span>Holidays: 10am – 4pm</span></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>St Stephen's Green,<br>Dublin 2, 8PQR79</p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <a href="tel:+353209192682">+353 20 919 2682</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Aries Ventures Barbershop. All rights reserved.</p>
+          <p>Crafted with <i class="fas fa-heart" style="color: var(--color-gold-primary); font-size: 0.7rem;"></i> by Aries Ventures</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Font Awesome -->
+    <script
+      src="https://kit.fontawesome.com/c7dbda0798.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Site Scripts -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

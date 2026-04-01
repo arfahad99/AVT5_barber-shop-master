@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Aries Ventures">
+    <meta
+      name="description"
+      content="Book your appointment at Aries Ventures Barbershop. View our pricing for haircuts, beard trims, and shaves. Premium grooming services."
+    >
+    <meta
+      name="keywords"
+      content="barber prices, haircut booking, beard trim cost, barbershop appointment, aries ventures pricing"
+    >
+
+    <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <title>Services & Pricing — Aries Ventures Barbershop</title>
+  </head>
+
+  <body>
+    <!-- ═══════ NAVIGATION ═══════ -->
+    <nav class="navbar" id="main-navbar">
+      <div class="container">
+        <a href="index.html" class="logo-link">
+          <img
+            class="logo-image"
+            src="assets/images/aries-logo.png"
+            alt="Aries Ventures Barbershop logo"
+          >
+          <div class="logo-text">
+            <span class="logo-name">Aries Ventures</span>
+            <span class="logo-tagline">Barbershop</span>
+          </div>
+        </a>
+
+        <input type="checkbox" id="burger-input">
+        <label class="burger-label" for="burger-input" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <div class="nav-overlay" id="nav-overlay"></div>
+
+        <div class="nav-menu" id="nav-menu">
+          <a href="index.html">Home</a>
+          <a href="booknow.html" class="active">Services & Pricing</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="booknow.html#appointment" class="btn btn-primary nav-book-btn">Book Now</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ═══════ PAGE HERO ═══════ -->
+    <header class="page-hero">
+      <div class="container">
+        <span class="section-label reveal">Services & Pricing</span>
+        <h1 class="section-title reveal" style="font-size: 3rem;">Choose Your <span>Service</span></h1>
+        <div class="gold-line reveal"></div>
+        <p class="section-subtitle reveal" style="margin: 16px auto 0; text-align: center;">
+          Premium grooming at fair prices. Every service includes a complimentary consultation.
+        </p>
+      </div>
+    </header>
+
+    <!-- ═══════ MAIN CONTENT ═══════ -->
+    <main>
+      <!-- ── PRICING SECTION ── -->
+      <section class="pricing-section section-padding" id="pricing">
+        <div class="container">
+          <div class="pricing-grid">
+            <!-- Haircut Pricing -->
+            <div class="pricing-card reveal reveal-delay-1">
+              <div class="pricing-card-header">
+                <h3><i class="fas fa-cut"></i> Men's Haircut</h3>
+                <p>Classic to contemporary styles</p>
+              </div>
+              <table class="pricing-table">
+                <tr>
+                  <th>Buzz Cut</th>
+                  <td>€ 20</td>
+                </tr>
+                <tr>
+                  <th>Crew Cut</th>
+                  <td>€ 20</td>
+                </tr>
+                <tr>
+                  <th>Faux Hawk</th>
+                  <td>€ 30</td>
+                </tr>
+                <tr>
+                  <th>Spiky Hair</th>
+                  <td>€ 30</td>
+                </tr>
+                <tr>
+                  <th>Ivy League</th>
+                  <td>€ 25</td>
+                </tr>
+                <tr>
+                  <th>Kids Trim</th>
+                  <td>€ 18</td>
+                </tr>
+                <tr>
+                  <th>Custom Style</th>
+                  <td class="by-agreement">by agreement</td>
+                </tr>
+              </table>
+            </div>
+
+            <!-- Beard & Shave Pricing -->
+            <div class="pricing-card reveal reveal-delay-2">
+              <div class="pricing-card-header">
+                <h3><i class="fas fa-user-alt"></i> Beard Trim & Shave</h3>
+                <p>Sculpted perfection guaranteed</p>
+              </div>
+              <table class="pricing-table">
+                <tr>
+                  <th>Beard Trim + Haircut</th>
+                  <td>€ 35</td>
+                </tr>
+                <tr>
+                  <th>Simple Beard Trim</th>
+                  <td>€ 15</td>
+                </tr>
+                <tr>
+                  <th>Beard Trim & Neckline Shave</th>
+                  <td>€ 20</td>
+                </tr>
+                <tr>
+                  <th>Custom Beard Style</th>
+                  <td>€ 20</td>
+                </tr>
+                <tr>
+                  <th>Head Shave</th>
+                  <td>€ 20</td>
+                </tr>
+                <tr>
+                  <th>Face Shave</th>
+                  <td>€ 10</td>
+                </tr>
+                <tr>
+                  <th>Full Shave</th>
+                  <td>€ 28</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── APPOINTMENT SECTION ── -->
+      <section class="appointment-section section-padding" id="appointment">
+        <div class="container">
+          <div class="appointment-grid">
+            <!-- Form -->
+            <div class="appointment-form-wrapper reveal">
+              <form action="https://formdump.codeinstitute.net/" method="POST" class="appointment-form">
+                <span class="section-label">Book Now</span>
+                <h2>Schedule Your <span class="text-gold">Appointment</span></h2>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="f_name">First Name</label>
+                    <input
+                      type="text"
+                      id="f_name"
+                      name="f_name"
+                      placeholder="Enter your first name"
+                      required
+                    >
+                  </div>
+                  <div class="form-group">
+                    <label for="l_name">Last Name</label>
+                    <input
+                      type="text"
+                      id="l_name"
+                      name="l_name"
+                      placeholder="Enter your last name"
+                      required
+                    >
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="p_number">Phone Number</label>
+                    <input
+                      type="tel"
+                      id="p_number"
+                      name="p_number"
+                      placeholder="+353 xxx xxx xxxx"
+                    >
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      placeholder="your@email.com"
+                      required
+                    >
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="date">Preferred Date</label>
+                    <input type="date" id="date" name="date" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="time">Preferred Time</label>
+                    <input type="time" id="time" name="time" required>
+                  </div>
+                </div>
+
+                <div class="service-selection">
+                  <h3>Select Your Service</h3>
+                  <div class="service-checkboxes">
+                    <div class="checkbox-card">
+                      <input type="checkbox" id="haircut-checkbox" name="haircut">
+                      <label for="haircut-checkbox">
+                        <i class="fas fa-cut"></i>
+                        <span>Haircut</span>
+                      </label>
+                    </div>
+                    <div class="checkbox-card">
+                      <input type="checkbox" id="beard-trim-checkbox" name="beard-trim">
+                      <label for="beard-trim-checkbox">
+                        <i class="fas fa-user-alt"></i>
+                        <span>Beard Trim</span>
+                      </label>
+                    </div>
+                    <div class="checkbox-card">
+                      <input type="checkbox" id="shave-checkbox" name="shave">
+                      <label for="shave-checkbox">
+                        <i class="fas fa-wind"></i>
+                        <span>Shave</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-submit">
+                  <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-check-circle"></i> Confirm Booking
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Side Info -->
+            <div class="appointment-info reveal">
+              <div class="appointment-info-card">
+                <h3><i class="fas fa-map-marker-alt text-gold"></i> Visit Us</h3>
+                <div class="info-item">
+                  <i class="fas fa-location-arrow"></i>
+                  <p>St Stephen's Green,<br>Dublin 2, 8PQR79</p>
+                </div>
+                <div class="info-item">
+                  <i class="fas fa-phone-alt"></i>
+                  <a href="tel:+353209192682">+353 20 919 2682</a>
+                </div>
+              </div>
+
+              <div class="appointment-info-card">
+                <h3><i class="fas fa-clock text-gold"></i> Opening Hours</h3>
+                <div class="info-item">
+                  <i class="far fa-calendar-alt"></i>
+                  <p>Monday — Saturday<br>8:00 AM – 8:00 PM</p>
+                </div>
+                <div class="info-item">
+                  <i class="fas fa-calendar-week"></i>
+                  <p>Sunday & Holidays<br>10:00 AM – 4:00 PM</p>
+                </div>
+              </div>
+
+              <div class="appointment-info-card">
+                <h3><i class="fas fa-info-circle text-gold"></i> Good to Know</h3>
+                <div class="info-item">
+                  <i class="fas fa-check"></i>
+                  <p>Walk-ins welcome, but appointments are recommended for guaranteed seating.</p>
+                </div>
+                <div class="info-item">
+                  <i class="fas fa-check"></i>
+                  <p>Free consultation with every first visit to determine your ideal style.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── MAP SECTION ── -->
+      <section class="map-section">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2915.8798257918265!2d-6.257384079511361!3d53.3405581824068!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48670e992e3291a3%3A0x5cd11f005ad837c!2sSt%20Stephen&#39;s%20Green!5e0!3m2!1sen!2sie!4v1669653344098!5m2!1sen!2sie"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Aries Ventures Barbershop location on Google Maps"
+        ></iframe>
+      </section>
+    </main>
+
+    <!-- ═══════ FOOTER ═══════ -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="logo-link">
+              <img class="logo-image" src="assets/images/aries-logo.png" alt="Aries Ventures Barbershop logo">
+              <div class="logo-text">
+                <span class="logo-name">Aries Ventures</span>
+                <span class="logo-tagline">Barbershop</span>
+              </div>
+            </a>
+            <p>
+              Where tradition meets modern style. Experience premium grooming
+              crafted by master barbers in a luxury setting.
+            </p>
+            <div class="footer-social">
+              <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Visit our Twitter page">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Visit our Facebook page">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Visit our Instagram page">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="booknow.html">Services & Pricing</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="booknow.html#appointment">Book Now</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Opening Hours</h4>
+            <ul>
+              <li><span>Mon — Sat: 8am – 8pm</span></li>
+              <li><span>Sunday: 10am – 4pm</span></li>
+              <li><span>Holidays: 10am – 4pm</span></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact Us</h4>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>St Stephen's Green,<br>Dublin 2, 8PQR79</p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <a href="tel:+353209192682">+353 20 919 2682</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Aries Ventures Barbershop. All rights reserved.</p>
+          <p>Crafted with <i class="fas fa-heart" style="color: var(--color-gold-primary); font-size: 0.7rem;"></i> by Aries Ventures</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Font Awesome -->
+    <script
+      src="https://kit.fontawesome.com/c7dbda0798.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Site Scripts -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
